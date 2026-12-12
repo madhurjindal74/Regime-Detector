@@ -1,0 +1,8 @@
+,Sharpe @ 0 bps,Sharpe @ 5 bps,Sharpe @ 10 bps,Sharpe @ 20 bps
+HMM (raw daily),0.642,0.563,0.484,0.325
+HMM (market),0.567,0.529,0.490,0.411
+HMM (market+macro),0.611,0.573,0.535,0.459
+Jump model (raw daily),0.721,0.714,0.707,0.694
+Jump model (market),0.575,0.537,0.500,0.425
+Jump model (market+macro),0.564,0.538,0.511,0.457
+200-day moving average,0.623,0.571,0.518,0.412

@@ -1,0 +1,11 @@
+,2008 financial crisis,2011 debt-ceiling selloff,2018 Q4 selloff,2020 COVID crash,2022 rate-hike bear market
+HMM (raw daily),-0.0181,-0.0269,-0.0190,-0.0200,-0.0667
+HMM (market),0.1084,-0.0518,-0.0427,-0.0200,-0.1124
+HMM (market+macro),0.1084,0.0675,-0.0427,-0.0200,-0.1227
+Jump model (raw daily),-0.3716,-0.2195,-0.1870,-0.0620,-0.2406
+Jump model (market),0.1084,-0.0479,-0.0610,-0.0200,-0.1343
+Jump model (market+macro),0.1084,-0.0001,-0.1088,-0.0543,-0.1951
+Buy & hold SPY,-0.5477,-0.1841,-0.1870,-0.3340,-0.2406
+60/40 stocks/bonds,-0.3102,-0.0622,-0.1035,-0.1891,-0.2053
+200-day moving average,-0.0667,-0.0440,-0.0951,-0.1659,-0.1709
+Volatility targeting (12%),-0.2814,-0.1391,-0.1287,-0.1327,-0.1429

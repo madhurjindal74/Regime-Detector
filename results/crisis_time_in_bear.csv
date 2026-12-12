@@ -1,0 +1,8 @@
+,2008 financial crisis,2011 debt-ceiling selloff,2018 Q4 selloff,2020 COVID crash,2022 rate-hike bear market
+HMM (raw daily),0.916,0.450,0.788,0.875,0.944
+HMM (market),1.000,0.495,0.773,0.875,0.954
+HMM (market+macro),1.000,1.000,0.773,0.875,0.949
+Jump model (raw daily),0.629,0.202,0.000,0.583,0.000
+Jump model (market),1.000,0.578,0.576,0.875,0.786
+Jump model (market+macro),1.000,0.679,0.727,0.792,0.770
+200-day moving average,0.882,0.404,0.561,0.667,0.781
