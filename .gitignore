@@ -6,4 +6,3 @@ venv/
 .vscode/
 # Downloaded market data: recreated by `python run.py`
 data/
-HOW_IT_WORKS.md
